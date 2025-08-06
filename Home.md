@@ -28,5 +28,5 @@ Whether you're a new user or a seasoned admin, this is the place to find the inf
 * [[PbP Activity Tracker (Premium)|PbP Activity Tracker]]
 
 ### **Support**
-* [[Frequently Asked Questions (FAQ)]]
+* [[Frequently Asked Questions (FAQ)|Frequently Asked Questions]]
 * [[How to Report a Bug]]
