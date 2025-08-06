@@ -65,5 +65,5 @@ Your server is now configured. Users who meet the criteria you've set can now us
 
 ---
 ### Where to Next?
-* Curious about more advanced options? Learn about **[[Bot Permission Profiles (Premium)]]**.
+* Curious about more advanced options? Learn about **[[Bot Permission Profiles (Premium)|Bot Permission Profiles]]**.
 * Want to see the creation process in action? Check out the **[[Detailed Guide: /new_game]]**.
