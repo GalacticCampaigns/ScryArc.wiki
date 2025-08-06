@@ -48,5 +48,5 @@ What happens after you click "Submit" depends entirely on your server's configur
 
 ---
 ### Where to Next?
-* Need to make changes after a game is created? See the **[[Detailed Guide: /manage_games (Premium)]]**.
+* Need to make changes after a game is created? See the **[[Detailed Guide: /manage_games (Premium)|Detailed Guide: /manage_games]]**.
 * Finished your campaign? Learn how to **[[Detailed Guide: /archive_game]]**.
