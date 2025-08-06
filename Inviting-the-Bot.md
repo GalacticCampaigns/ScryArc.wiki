@@ -7,7 +7,7 @@ Adding Scryarc to your server is the first step to automating your campaign setu
 
 This link is pre-configured with the recommended permissions for Scryarc to operate flawlessly. For most users, this is the only link you will need.
 
-**[➡️ Click here to invite Scryarc to your server!](https://discord.com/api/oauth2/authorize?client_id=1402363837637988488&permissions=8&scope=bot%20applications.commands)**
+**[➡️ Click here to invite Scryarc to your server!](https://discord.com/oauth2/authorize?client_id=1402363837637988488&permissions=275146427408&integration_type=0&scope=bot+applications.commands)**
 
 *(Note: The link requests `Administrator` permission because it is the simplest way to ensure the bot can manage all the channels and roles it needs to create without running into complex permission issues.)*
 
