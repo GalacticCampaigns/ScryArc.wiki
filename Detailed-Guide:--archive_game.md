@@ -31,5 +31,5 @@ Once confirmed, the bot will update the game's status in the database and send a
 
 ---
 ### Where to Next?
-* Need an admin to make a change to an archived game? See the **[[Detailed Guide: /manage_games (Premium)]]**.
+* Need an admin to make a change to an archived game? See the **[[Detailed Guide: /manage_games (Premium)|Detailed Guide: /manage_games]]**.
 * Want to start a new campaign? Head back to the **[[Detailed Guide: /new_game]]**.
