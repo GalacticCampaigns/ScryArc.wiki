@@ -20,12 +20,12 @@ Whether you're a new user or a seasoned admin, this is the place to find the inf
 * [[Detailed Guide: /new_game]]
 * [[Detailed Guide: /config]]
 * [[Detailed Guide: /archive_game]]
-* [[Detailed Guide: /manage_games (Premium)]]
+* [[Detailed Guide: /manage_games (Premium)|Detailed Guide: /manage_games]]
 
 ### **Features in Detail**
 * [[The Moderator Approval Queue]]
-* [[Bot Permission Profiles (Premium)]]
-* [[PbP Activity Tracker (Premium)]]
+* [[Bot Permission Profiles (Premium)|Bot Permission Profiles]]
+* [[PbP Activity Tracker (Premium)|PbP Activity Tracker]]
 
 ### **Support**
 * [[Frequently Asked Questions (FAQ)]]
