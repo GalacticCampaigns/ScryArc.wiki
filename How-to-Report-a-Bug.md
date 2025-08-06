@@ -44,5 +44,5 @@ If possible, please include a screenshot of the issue or copy and paste the exac
 
 ---
 ### Where to Next?
-* Have a question that isn't a bug? Check the **[[Frequently Asked Questions (FAQ)|Frequently Asked Questions (FAQ)]]**.
+* Have a question that isn't a bug? Check the **[[Frequently Asked Questions (FAQ)|Frequently Asked Questions]]**.
 * Need direct help from the community? Join our **[Community Support Server](https://discord.gg/your-invite-link)**.
