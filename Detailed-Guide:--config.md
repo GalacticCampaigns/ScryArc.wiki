@@ -41,11 +41,7 @@ All configuration options are managed through subcommands (e.g., `/config mode`,
 ### Subcommand: `naming`
 * **Description:** Sets the template used for naming all new game channels.
 * **Usage:** `/config naming template: <Your Template>`
-* **Details:** Your template must include at least one placeholder to be valid.
-* **Available Placeholders:**
-    * `{game_name}`: The name of the game provided by the user.
-    * `{gm_name}`: The server display name of the user creating the game.
-    * `{system}`: The TTRPG system provided by the user.
+* **Details:** Your template must include at least one placeholder to be valid. For a complete list of all available placeholders, please see the [[Available Placeholders|Placeholders]] guide.
 
 ---
 ### Subcommand: `permissions`
@@ -55,5 +51,5 @@ All configuration options are managed through subcommands (e.g., `/config mode`,
 
 ---
 ### Where to Next?
-* Now that you're configured, see the user-facing side of things in the **[[Detailed Guide: /new_game]]**.
-* Learn how to archive a game with the **[[Detailed Guide: /archive_game]]**.
+* Now that you're configured, see the user-facing side of things in the [[Detailed Guide: /new_game|Detailed Guide: /new_game]].
+* Learn how to archive a game with the [[Detailed Guide: /archive_game|Detailed Guide: /archive_game]].
