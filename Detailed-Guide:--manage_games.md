@@ -1,6 +1,6 @@
 # Detailed Guide: /manage_games
 
-The `/manage_games` command is a powerful dashboard for viewing and managing all games created by Scryarc on your server. 
+The `/manage_games` command is a powerful dashboard for viewing and managing all games created by Scryarc on your server. It includes a suite of commands for server administrators and specific tools for Game Masters to manage their own campaigns.
 
 ---
 ### GM Commands (Available to GMs for their own games)
@@ -13,7 +13,7 @@ This command allows a GM to manage the player roster for their games after creat
 
 #### **`/game link_external`**
 * **Description:** This command allows you to create a link between your Scryarc-managed game and a game in another service (like RPG Sage).
-* **Usage:** You select your Scryarc game and are then prompted to provide the name of the external service and the unique ID of your game on that platform. This is crucial for enabling future cross-bot integrations.
+* **Usage:** You first select your Scryarc game from a dropdown list. You will then be prompted to select the external bot from a second dropdown list that is automatically populated with all the bots on your server. Finally, a form will ask you to provide the unique ID of your game on that platform. This is crucial for enabling future cross-bot integrations.
 
 ---
 ### Administrator Dashboard
