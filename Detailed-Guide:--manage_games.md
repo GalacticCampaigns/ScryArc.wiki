@@ -1,48 +1,41 @@
-# Detailed Guide: /manage_games (Premium)
+# Detailed Guide: /manage_games
 
-**Note:** `/manage_games` is a premium feature.
-
-The `/manage_games` command is a powerful, administrator-only dashboard for viewing and managing all games created by Scryarc on your server. It provides a central hub for moderators to perform essential administrative tasks, correct errors, and maintain the health of the game roster.
+The `/manage_games` command is a powerful dashboard for viewing and managing all games created by Scryarc on your server. 
 
 ---
-### How to Use the Command
+### GM Commands (Available to GMs for their own games)
 
-To access the dashboard, simply type `/manage_games`. The bot will respond with an interactive message (likely an embed with buttons or a dropdown menu) that allows you to select a game and an action to perform.
+#### **`/game players`**
+This command allows a GM to manage the player roster for their games after creation.
 
-Only members with the `Administrator` permission can use this command.
+* **`add`**: Opens a prompt to select one of your games and a user to add. Scryarc automatically handles the permissions, either by assigning the game's specific role or by granting the user individual channel permissions, depending on how the server is configured.
+* **`remove`**: Opens a prompt to select one of your games and a user to remove. The command is "smart" and will automatically either remove the game's role from the user or remove their individual permission overwrites from all game channels.
+
+#### **`/game link_external`**
+* **Description:** This command allows you to create a link between your Scryarc-managed game and a game in another service (like RPG Sage).
+* **Usage:** You select your Scryarc game and are then prompted to provide the name of the external service and the unique ID of your game on that platform. This is crucial for enabling future cross-bot integrations.
 
 ---
-### Available Actions
+### Administrator Dashboard
 
-The management dashboard allows you to perform several key actions on any game, whether it's active or archived.
+Only members with the `Administrator` permission can use these commands on any game on the server.
 
 #### **View Game Details**
-* **Description:** Provides a complete overview of a specific game, including its name, the currently assigned GM, its status (active, archived, pending), the date it was created, and a link to its channel.
-* **Use Case:** Quickly get all the relevant information about a game without having to find its channel manually.
+* **Description:** Provides a complete overview of a specific game, including its name, the currently assigned GM(s), its status, and a link to its channel.
 
 #### **Edit Game Details**
-* **Description:** Opens a form allowing you to edit the core details of a game after it has been created.
-* **Editable Fields:**
-    * `Game Name`
-    * `Game System`
-    * `Description`
-* **Use Case:** This is perfect for correcting a typo in a game's name or updating the description without having to recreate the entire game.
+* **Description:** Opens a form allowing you to edit the core details of a game after it has been created (e.g., to fix a typo in the name).
 
 #### **Re-assign GM**
-* **Description:** Allows you to transfer ownership of a game from one user to another.
-* **How it Works:** You will be prompted to select a new user who will be granted all Game Master permissions for that game's channels. The old GM's special permissions will be removed.
-* **Use Case:** Indispensable for when a GM has to step down from their game and another user needs to take over.
+* **Description:** Allows you to transfer ownership or add/remove GMs from a game.
 
 #### **Force Archive**
-* **Description:** Manually archives a game. This is the administrative equivalent of the `/archive_game` command.
-* **Use Case:** Cleaning up games that a GM has abandoned but forgotten to archive themselves. This helps keep your active game count accurate.
+* **Description:** Manually archives any game on the server.
 
 #### **Delete Game**
-* **Description:** Permanently and irreversibly deletes a game.
-* **WARNING:** This action is destructive. It will delete the game's dedicated channels from your Discord server and remove its corresponding record from Scryarc's database. This action cannot be undone.
-* **Use Case:** Completely removing a game that was created in error or is no longer needed for archival purposes.
+* **Description:** Permanently and irreversibly deletes a game's channels and its database record. **This action cannot be undone.**
 
 ---
 ### Where to Next?
-* Need to understand the full configuration suite? See the **[[Detailed Guide: /config]]**.
-* Want to know more about premium features? Check out our **[[Free vs. Premium Tiers]]** page.
+* Need to understand the full configuration suite? See the [[Detailed Guide: /config|Detailed Guide: /config]].
+* Want to know more about premium features? Check out our [[Free vs. Premium Tiers|Free vs. Premium Tiers]].
