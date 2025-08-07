@@ -1,52 +1,48 @@
 # Detailed Guide: /new_game
 
-The `/new_game` command is the heart of Scryarc. It allows users to create a fully-formed game space on your server, complete with dedicated channels and pre-configured permissions. The exact behavior of this command depends on how your server administrators have configured Scryarc using the `/config` command.
+The `/new_game` command is the heart of Scryarc. It is the command that allows a user to create a fully-formed game space on your server, complete with dedicated channels and pre-configured permissions, all based on a server-specific blueprint.
+
+The exact behavior of this command depends on how your server administrators have configured the available **Game Templates** and the server's **Game Creation Mode**.
 
 ---
 ### How to Use the Command
 
-To begin, simply type `/new_game` in any channel where you have permission. This will open a pop-up form (a Discord Modal) with several fields for you to fill out.
+To begin, simply type `/new_game` in any channel where you have permission. This will present you with a series of options to define your new game.
 
 ---
 ### Command Options
 
-Here is a breakdown of each option available in the form:
+#### **`template`** (Required)
+* **Description:** The first and most important choice. This dropdown menu allows you to select the "blueprint" for your game.
+* **Details:** Each template, created by your server's administrators, defines the entire structure of your game space—what channels are created, their names, and their default permissions. Read the description for each template to understand what it provides.
 
 #### **`name`** (Required)
 * **Description:** The official name of your game or campaign.
-* **Details:** This is a required field and is limited to 100 characters. The name you provide will be used to generate the channel name based on the server's configured template.
+* **Details:** This is a required field and is limited to 100 characters. The name you provide will be used in placeholders to generate channel names.
 
-#### **`system`** (Optional)
-* **Description:** The tabletop roleplaying game system you will be using (e.g., D&D 5e, Pathfinder 2e, Call of Cthulhu).
-* **Details:** This field is optional and can be used as a placeholder in the channel naming template. It helps players quickly identify the type of game being run.
+#### **`access`** (Required)
+* **Description:** Sets the visibility of your game for users who are not players.
+* **Options:**
+    * **`Public`:** Non-players (`@everyone`) will be able to see and read the main game channels.
+    * **`Private`:** The game's channels will be completely invisible to anyone who is not explicitly a GM or a player in the game.
 
-#### **`description`** (Optional)
-* **Description:** A brief, one-or-two-sentence pitch for your game.
-* **Details:** This description will be used as the topic for the newly created game channel, making it easy for users to see what the campaign is about at a glance.
+#### **`co_gm_1`, `co_gm_2`, `co_gm_3`** (Optional)
+* **Description:** Allows you to designate up to three other users as co-Game Masters.
+* **Details:** Any user you select here will be granted the full "GM" permission set for the game, as defined in the template you selected.
 
-#### **`private`** (Optional)
-* **Description:** If set to `True`, the created game channels will be private and only visible to the Game Master and any players they manually invite.
-* **Details:** This determines whether the game is created in the server's public or private game category, as defined by the server administrator.
-
-#### **`max_players`** (Optional)
-* **Description:** The maximum number of players you are looking for in your game, including the GM.
-* **Details:** This is a purely informational field that can be displayed to potential players. It must be a number between 2 and 20.
+#### **`system`**, **`description`**, **`private`**, **`max_players`**
+* These options function as they did previously, providing additional metadata for your game that can be used in channel topics and naming conventions.
 
 ---
 ### The Creation Process
 
 What happens after you click "Submit" depends entirely on your server's configuration:
 
-* **If the server is in "Open" or "Role-Restricted" mode:** Your game channels and role will be created instantly. Scryarc will send a public confirmation message with a link to your new channel.
+* **If the server is in "Open" or "Role-Restricted" mode:** Your game space will be created instantly based on your chosen template. Scryarc will send a confirmation message with links to your new channels.
 
-* **If the server is in "Moderator Approval" mode:** Your request will be sent to the server's moderation team. You will receive a private confirmation that your request is pending. If your request is approved, Scryarc will send you a DM to let you know your channels have been created. If it is denied, you will also be notified via DM.
-
-### Important Notes & Limits
-
-* **Free Tier Limit:** On servers using the free tier of Scryarc, there is a limit of 10 active games. If this limit is reached, you will not be able to create a new game until an old one is archived.
-* **Cooldown:** To prevent spam, there is a 30-second cooldown on using the `/new_game` command.
+* **If the server is in "Moderator Approval" mode:** Your request will be sent to the server's moderation team for review. You will receive a private confirmation that your request is pending. If your request is approved, Scryarc will send you a DM to let you know your channels have been created.
 
 ---
 ### Where to Next?
-* Need to make changes after a game is created? See the **[[Detailed Guide: /manage_games (Premium)|Detailed Guide: /manage_games]]**.
-* Finished your campaign? Learn how to **[[Detailed Guide: /archive_game]]**.
+* Need to make changes after a game is created? See the [[Detailed Guide: /manage_games|Detailed Guide: /manage_games]].
+* Finished your campaign? Learn how to [[Detailed Guide: /archive_game|Detailed Guide: /archive_game]].
