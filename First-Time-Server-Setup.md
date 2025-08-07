@@ -27,7 +27,7 @@ The "Starter Campaign" template is designed to be a great starting point, but yo
     * This command will open an interactive form (a Discord Modal) where you can customize every aspect of this template, including:
         * **Template Name & Description:** Rename it to something that makes sense for your community.
         * **Creation Style:** Decide if this template should create a new category for each game or place channels in an existing one.
-        * **Channel Layout:** Add, remove, or rename the default channels. When customizing channel names, you can use placeholders to dynamically insert information. For a full list of options, see the [[Available Placeholders|Available Placeholders]] guide.
+        * **Channel Layout:** Add, remove, or rename the default channels. When customizing channel names, you can use placeholders to dynamically insert information. For a full list of options, see the [[Available Placeholders|Placeholders]] guide.
         * **Permissions & Tags:** For each channel in the template, you can set default permissions for roles and pre-define tags for any forum channels.
 
 This template will now serve as the default blueprint for new games on your server.
