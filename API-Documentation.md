@@ -60,7 +60,9 @@ Represents the configuration for a specific Discord server.
 The Games resource allows you to manage the lifecycle of campaigns.
 
 #### `POST /games`
-Creates a new game on a server. The request body must contain all the necessary information to create the game. This endpoint triggers the full game creation logic, including the moderator approval workflow if the server is configured for it.
+Creates a new game on a server. The request body must contain all the necessary information to create the game.
+
+* **External Game Linking:** You can optionally include an `externalGameLink` object in the request body. If provided, Scryarc will automatically create an association between the new Scryarc game and the game ID from your external service.
 
 * **Request Body:**
     ```json
@@ -69,11 +71,15 @@ Creates a new game on a server. The request body must contain all the necessary 
       "templateId": 1,
       "gameName": "The Sunless Citadel",
       "access": "Private",
-      "gms": ["123456789012345678", "234567890123456789"],
+      "gms": ["123456789012345678"],
       "players": ["345678901234567890"],
       "options": {
         "system": "D&D 5e",
-        "description": "A classic adventure into a ruined fortress."
+        "description": "A classic adventure."
+      },
+      "externalGameLink": {
+        "service": "rpg-sage",
+        "externalId": "SAGE-GAME-ID-12345"
       }
     }
     ```
@@ -81,13 +87,13 @@ Creates a new game on a server. The request body must contain all the necessary 
     ```json
     {
       "status": "success",
-      "message": "Game 'The Sunless Citadel' is being created.",
+      "message": "Game 'The Sunless Citadel' created.",
       "gameId": 118
     }
     ```
 
-#### `GET /games/{gameId}`
-Retrieves detailed information about a specific game.
+#### `GET /api/external-games/{service}/{externalId}`
+Retrieves the full Scryarc game data object associated with an external game ID.
 
 * **Successful Response (200 OK):**
     ```json
@@ -98,63 +104,20 @@ Retrieves detailed information about a specific game.
       "access": "Private",
       "templateId": 1,
       "guildId": "876543210987654321",
-      "channels": [
-        {
-          "id": "987654321098765432",
-          "name": "ooc-chat",
-          "type": "Text"
-        },
-        {
-          "id": "987654321098765433",
-          "name": "character-sheets",
-          "type": "Forum"
-        }
-      ],
-      "gms": ["123456789012345678", "234567890123456789"],
-      "players": ["345678901234567890"],
-      "createdAt": "2025-08-07T18:40:00.000Z"
+      "channels": [{"id": "987654321098765432", "name": "ooc-chat"}],
+      "gms": ["123456789012345678"],
+      "players": ["345678901234567890"]
     }
     ```
 
 #### `PATCH /games/{gameId}/archive`
-Archives a specific game, changing its status to `archived`.
+Archives a specific game.
 
 * **Request Body:** (Empty)
 * **Successful Response (200 OK):**
     ```json
     {
       "status": "success",
-      "message": "Game ID 118 has been successfully archived."
+      "message": "Game ID 118 has been archived."
     }
     ```
-
-### **Channels**
-
-The Channels resource allows for dynamic creation and deletion of channels within an existing game.
-
-#### `POST /games/{gameId}/channels`
-Creates a new, temporary channel within a game's category. This is ideal for creating private scene channels on the fly.
-
-* **Request Body:**
-    ```json
-    {
-      "name": "private-scene-with-the-king",
-      "type": "Text",
-      "topic": "A secret meeting in the throne room.",
-      "usersWithAccess": ["123456789012345678", "345678901234567890"]
-    }
-    ```
-* **Successful Response (201 Created):**
-    ```json
-    {
-      "status": "success",
-      "channelId": "987654321098765434",
-      "message": "Channel 'private-scene-with-the-king' created successfully."
-    }
-    ```
-
-#### `DELETE /channels/{channelId}`
-Deletes a channel. For security, this endpoint is restricted to only deleting channels that were previously created via the API.
-
-* **Request Body:** (Empty)
-* **Successful Response (204 No Content):** (No response body)
