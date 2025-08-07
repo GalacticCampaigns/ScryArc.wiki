@@ -30,8 +30,9 @@ To begin, simply type `/new_game` in any channel where you have permission. This
 * **Description:** Allows you to designate up to three other users as co-Game Masters.
 * **Details:** Any user you select here will be granted the full "GM" permission set for the game, as defined in the template you selected.
 
-#### **`system`**, **`description`**, **`private`**, **`max_players`**
-* These options function as they did previously, providing additional metadata for your game that can be used in channel topics and naming conventions.
+#### **`player1`, `player2`, `player3`, ...** (Optional)
+* **Description:** Allows you to designate the initial players for your game.
+* **Details:** When you create the game, Scryarc will automatically handle assigning these players. Based on your server's configuration, the bot will either grant these users a new, game-specific role or give them individual permission overwrites for the channels.
 
 ---
 ### The Creation Process
