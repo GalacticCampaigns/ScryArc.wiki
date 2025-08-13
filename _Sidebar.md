@@ -9,7 +9,6 @@
 
 ### **Commands Reference**
 * [[Commands List]]
-* [[Additional Placeholders|Placeholders]]
 * [[Detailed Guide: /new_game|]]
 * [[Detailed Guide: /config|]]
      * [[Additional Placeholders|Placeholders]]
